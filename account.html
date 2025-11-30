@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Account - ShelfSpace</title>
+<link rel="stylesheet" href="style.css">
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+/>
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<div id="loading-screen">
+  <div class="loader"></div>
+</div>
+
+<header class="top-nav">
+  <a href="index.html" class="logo">
+    <img src="open-book.png" alt="ShelfSpace Logo">
+    <span class="logo-text">ShelfSpace</span>
+  </a>
+  <a href="cart.html" class="cart">
+    <i class="fas fa-shopping-cart"></i>
+    <span id="cart-count">0</span>
+    <span class="cart-text">Your Cart 🛒</span>
+  </a>
+</header>
+
+<section class="account-section">
+  <h2 class="section-title">Your Account</h2>
+
+  <div class="account-card theme-card">
+    <h4>Theme</h4>
+    <button id="theme-toggle" class="theme-btn">🌙 Dark Mode</button>
+  </div>
+
+  <div class="account-cards">
+    <div class="account-card">
+      <h4>Name</h4>
+      <p>Kalbo Lubo</p>
+    </div>
+    <div class="account-card">
+      <h4>Email</h4>
+      <p>johndoe<br>@example.com</p>
+    </div>
+    <div class="account-card">
+      <h4>Orders</h4>
+      <p>₱500</p>
+    </div>
+    <div class="account-card">
+      <h4>Membership</h4>
+      <p>Premium</p>
+    </div>
+  </div>
+
+  <section class="team-section">
+    <h2 class="section-title">Meet the Kolokoys</h2>
+    <div class="team-cards">
+      <div class="team-card">
+        <img src="alimuot.jpg" alt="Alimuot">
+        <p>Alimuot</p>
+      </div>
+      <div class="team-card">
+        <img src="cea.jpg" alt="Cea">
+        <p>Cea</p>
+      </div>
+      <div class="team-card">
+        <img src="lubo.jpg" alt="Lubo">
+        <p>Lubo</p>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<nav class="bottom-nav">
+  <div class="bottom-nav">
+    <a href="index.html">
+      <i class="fas fa-home"></i>
+      <span>Home</span>
+    </a>
+    <a href="book.html">
+      <i class="fas fa-book"></i>
+      <span>Books</span>
+    </a>
+    <a href="genre.html">
+      <i class="fas fa-layer-group"></i>
+      <span>Genre</span>
+    </a>
+    <a href="account.html" class="active">
+      <i class="fas fa-user"></i>
+      <span>Account</span>
+    </a>
+  </div>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>

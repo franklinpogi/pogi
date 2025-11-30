@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cart - ShelfSpace</title>
+<link rel="stylesheet" href="style.css">
+
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+/>
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  
+  <div id="loading-screen">
+    <div class="loader"></div>
+  </div>
+  
+<header class="top-nav">
+    <a href="index.html" class="logo">
+        <img src="open-book.png" alt="ShelfSpace Logo">
+        <span class="logo-text">ShelfSpace</span>
+    </a>
+    <a href="cart.html" class="cart">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="cart-count">0</span>
+        <span class="cart-text">Your Cart 🛒</span>
+    </a>
+</header>
+
+<section class="cart-section">
+    <h2 class="section-title">Your Cart</h2>
+    <div class="cart-container">
+        <div id="cart-items" class="cart-items"></div>
+
+        <div class="cart-summary">
+            <h3>Total: ₱<span id="cart-total">0</span></h3>
+            <button id="checkout-btn" class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+</section>
+
+<nav class="bottom-nav">
+    <a href="index.html">
+        <i class="fas fa-home"></i>
+        <span>Home</span>
+    </a>
+    <a href="book.html">
+        <i class="fas fa-book"></i>
+        <span>Books</span>
+    </a>
+    <a href="genre.html">
+        <i class="fas fa-layer-group"></i>
+        <span>Genre</span>
+    </a>
+    <a href="account.html">
+        <i class="fas fa-user"></i>
+        <span>Account</span>
+    </a>
+    <a href="cart.html" class="active">
+        <i class="fas fa-shopping-cart"></i>
+        <span>Cart</span>
+    </a>
+</nav>
+
+<script src="script.js"></script>
+<div id="checkout-popup" class="popup hidden">
+    <div class="popup-content">
+        <i class="fas fa-check-circle success-icon"></i>
+        <h3>Purchase Successful!</h3>
+        <p>Thank you for your purchase 🎉</p>
+        <button id="popup-close">OK</button>
+    </div>
+</div>
+</body>
+</html>

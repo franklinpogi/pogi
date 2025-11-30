@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShelfSpace</title>
+<link rel="stylesheet" href="style.css">
+
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+/>
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<div id="loading-screen">
+    <div class="loader"></div>
+</div>
+
+<header class="top-nav">
+    <a href="index.html" class="logo">
+      
+        <img src="open-book.png" alt="ShelfSpace Logo">
+        <span class="logo-text">ShelfSpace</span>
+      
+    </a>
+<a href="cart.html" class="cart">
+    <i class="fas fa-shopping-cart"></i>
+    <span id="cart-count">0</span>
+    <span class="cart-text">Your Cart 🛒</span>
+</a>
+
+</header>
+<section class="hero">
+    <div class="hero-content">
+        <h1 class="no-dark animated-text">Give yourself <br> a good book</h1>
+        <p class="animated-text">Discover your next favorite story and get lost in imagination.</p>
+        <a href="book.html" class="btn animated-btn">Explore Now &#8594;</a>
+    </div>
+    <div class="hero-img">
+        <img src="bg.jpg" alt="Hero Image" class="animated-img">
+    </div>
+    <div class="floating-books">
+        <i class="fas fa-book"></i>
+        <i class="fas fa-book"></i>
+        <i class="fas fa-book"></i>
+    </div>
+</section>
+<section class="section">
+    <h2 class="section-title">Popular Books</h2>
+    <div class="cards two-columns" id="popular-books">
+    </div>
+</section>
+
+<nav class="bottom-nav">
+    <div class="bottom-nav">
+    <a href="index.html" class="active">
+        <i class="fas fa-home"></i>
+        <span>Home</span>
+    </a>
+    <a href="book.html">
+        <i class="fas fa-book"></i>
+        <span>Books</span>
+    </a>
+    <a href="genre.html">
+        <i class="fas fa-layer-group"></i>
+        <span>Genre</span>
+    </a>
+    <a href="account.html">
+        <i class="fas fa-user"></i>
+        <span>Account</span>
+    </a>
+</div>
+</nav>
+
+<script src="script.js"></script>
+<div id="notify" class="notify hidden">
+    <i class="fas fa-check-circle"></i>
+    <span id="notify-text">Added to cart!</span>
+</div>
+</body>
+</html>
